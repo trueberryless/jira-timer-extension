@@ -3,7 +3,6 @@
   "name": "Jira Speaking Timer",
   "version": "1.0",
   "description": "Tracks speaking time when Jira Quick Filters change.",
-  "permissions": ["scripting", "tabs"],
   "host_permissions": ["https://your.company.jira.domain/*"],
   "content_scripts": [
     {
